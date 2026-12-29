@@ -1,7 +1,7 @@
 document.addEventListener('DOMContentLoaded', () => {
 
     // --- Web Audio UI Sound FX Engine ---
-    let soundEnabled = localStorage.getItem('portfolio-sound') !== 'false';
+    let soundEnabled = localStorage.getItem('portfolio-sound') === 'true';
     const soundBtn = document.getElementById('sound-toggle');
     const soundIcon = document.getElementById('sound-icon');
 

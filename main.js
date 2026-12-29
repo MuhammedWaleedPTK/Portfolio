@@ -172,9 +172,9 @@ document.addEventListener('DOMContentLoaded', () => {
         const roles = [
             "GAME DEVELOPER",
             "UNITY DEVELOPER",
-            "GAMEPLAY ARCHITECT",
-            "C# SYSTEMS ENGINEER",
-            "MOBILE OPTIMIZER"
+            "GAMEPLAY PROGRAMMER",
+            "TOOLS DEVELOPER",
+            "MOBILE GAME DEVELOPER"
         ];
 
         let roleIndex = 0;
